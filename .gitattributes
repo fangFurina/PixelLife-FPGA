@@ -1,0 +1,10 @@
+# Keep exact bytes for production SHA256 verification.
+* -text
+*.v linguist-language=Verilog
+1-hdmi/132/al_ip/** linguist-generated=true
+*.bit binary
+*.gz binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary

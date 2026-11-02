@@ -1,0 +1,23 @@
+{
+  "Project": "132",
+  "SliceCapacity": 9800,
+  "SliceLimit": 9600,
+  "PreviousSliceLimit": 9600,
+  "DecisionDate": "2026-10-31",
+  "Reason": "132 bootstrap from frozen131; parent candidate exceptions do not carry forward.",
+  "BoardCandidateExceptions": {
+    "132_a1_01": {
+      "SliceLimit": 9625,
+      "Build": "132_a1_01_seed267_eco1",
+      "DecisionDate": "2026-10-31",
+      "Reason": "User explicitly allowed this candidate9625 Slice and bit generation"
+    },
+    "132_a1_02": {
+      "SliceLimit": 9645,
+      "Build": "132_a1_02_seed268",
+      "DecisionDate": "2026-10-31",
+      "Reason": "User explicitly allowed this candidate9645 and bit generation"
+    }
+  },
+  "SoftSliceTarget": 9500
+}

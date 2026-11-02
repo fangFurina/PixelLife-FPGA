@@ -1,0 +1,16 @@
+{
+  "Date": "2026-11-01",
+  "Build": "132_a1_04_seed276",
+  "SHA256": "F6D045B02566757A64E3A24744DB31A1977D4554E36E3BD781DC02684CFB4BBE",
+  "ProtectedFilesChecked": 514,
+  "ProtectedFilesChanged": 0,
+  "LiveProductionFilesMatchBuildManifest": true,
+  "MatchingCompiledSnapshots": [
+    "run_td\\132_a1_04_seed276\\source_snapshot"
+  ],
+  "MainDocumentLocalLinksBroken": 0,
+  "ReportPages": 32,
+  "ReportImages": 14,
+  "ResourceChartCopiesAndWordImageIdentical": true,
+  "VisualQA": "32-page overview and resource/identity pages inspected"
+}

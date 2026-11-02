@@ -1,0 +1,20 @@
+# Local maintenance outputs and reference examples
+/_script_logs/
+/2-demo/
+# Regenerable build and simulator outputs
+/1-hdmi/132/run_td/
+/1-hdmi/132/sim/work*/
+/1-hdmi/132/sim/*.hex
+!/1-hdmi/132/sim/animation_headers.hex
+!/1-hdmi/132/sim/animation_headers_meta.hex
+/1-hdmi/132/sim/*.log
+/1-hdmi/132/sim/*.ppm
+/1-hdmi/132/sim/transcript
+*.wlf
+*.vcd
+*.ucdb
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+~$*
