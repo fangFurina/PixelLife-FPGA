@@ -1,8 +1,0 @@
-Print Route Property
--------------------------------------------------------
-  Parameters  |  Settings  |  Default Values  |  Note  
--------------------------------------------------------
-    effort    |    high    |      normal      |   *    
-   fix_hold   |    off     |        on        |   *    
-    timing    |     on     |        on        |        
--------------------------------------------------------

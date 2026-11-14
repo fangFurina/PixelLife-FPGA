@@ -16,6 +16,8 @@
 
 运行时的文件读取、帧缓存、图像处理、音频输出、交互控制和传感器协议由FPGA实现，无额外处理器参与。当前完赛版本为 **132 / 132_a1_04_seed276**。
 
+当前桌面使用版为 **137 / `137_a1_02_seed315`**，用户于 2026-11-12 确认暂定稿并已固化。[137 工程](1-hdmi/137/README.md) · [固化记录](1-hdmi/137/docs/137暂定稿与固化记录.md)
+
 ## 功能
 
 - TF卡SPI访问、FAT32扫描、BMP与WAV读取。
@@ -31,9 +33,9 @@
 
 | 入口 | 内容 |
 |---|---|
-| [132完整工程](1-hdmi/132/) | RTL、约束、IP、正式bit、仿真及构建脚本 |
-| [工程README](1-hdmi/132/README.md) | 完整源码导航、开发环境、构建仿真及遥控说明 |
-| [使用与验收](01-132工程使用与验收.md) | 硬件、媒体与操作 |
+| [132完赛工程（已归档）](../99-历史归档/完整工程/20261112_132至136版本登记/隔离产物/132/) | RTL、约束、IP、正式bit、仿真及构建脚本 |
+| [工程README](../99-历史归档/完整工程/20261112_132至136版本登记/工程/132/README.md) | 完整源码导航、开发环境、构建仿真及遥控说明 |
+| [使用与验收](01-工程使用与验收.md) | 硬件、媒体与操作 |
 | [系统架构与核心算法](02-系统架构与核心算法.md) | 存储、缩放、合成、音频与跨时钟域 |
 | [开发验证与资源优化](03-开发验证与资源优化.md) | 验证范围与工程方法 |
 | [项目历程与归档索引](04-项目历程与归档索引.md) | 本地历史资料索引 |
@@ -41,11 +43,11 @@
 ```text
 a_code/
 ├── README.md
-├── 01-132工程使用与验收.md
+├── 01-工程使用与验收.md
 ├── 02-系统架构与核心算法.md
 ├── 03-开发验证与资源优化.md
 ├── 04-项目历程与归档索引.md
-└── 1-hdmi/132/
+└── 1-hdmi/137/
     ├── src/           # 生产RTL及初始化数据
     ├── constraints/   # 引脚与时序约束
     ├── al_ip/         # 安路IP
@@ -54,8 +56,8 @@ a_code/
     ├── _script_logs/  # 入口依赖的辅助脚本
     ├── docs/          # 发布记录及SHA256清单
     ├── 000/           # 正式bit命名副本
-    ├── pic_sdram.al
-    └── pic_sdram.bit
+    ├── run_td/        # 本地构建输出（不入库）
+    └── pic_sdram.al
 ```
 
 ## 快速开始
@@ -66,39 +68,39 @@ a_code/
 $env:TD_HOME = 'D:/Anlogic/TD_6.2.1_Engineer_6.2.168.116'
 
 # 校验正式输入与工程身份
-pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/132/scripts/validate.ps1
+pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/137/scripts/validate.ps1
 
 # 运行维护基线与功能专项
-pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/132/scripts/simulate.ps1
+pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/137/scripts/simulate.ps1
 
 # 综合、布局布线与报告检查
-pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/132/scripts/build.ps1
+pwsh -NoProfile -ExecutionPolicy Bypass -File ./1-hdmi/137/scripts/build.ps1
 ```
 
-按实际安装位置设置TD_HOME。构建通过快照修正TD项目路径，输出到132/run_td，不自动覆盖正式bit。
+按实际安装位置设置TD_HOME。构建通过快照修正TD项目路径，输出到137/run_td，不自动覆盖正式bit。
 
-## 正式资源与身份
+## 当前工程资源与身份（137）
 
 | 指标 | 结果 |
 |---|---:|
-| Slice | 9532 / 9800 |
-| LUT | 18792 / 19600 |
-| 寄存器 | 9821 / 19600 |
-| BRAM9K / BRAM32K | 64 / 64，16 / 16 |
-| DSP / PLL | 26 / 29，2 / 4 |
+| Slice | 9755 / 9800 |
 | 六时钟域时序 | 零违例 |
-| Setup / Hold最小余量 | +45ps / +36ps |
+| Setup / Hold最小余量 | +131ps / +23ps |
 
-UART身份：`32_a1_04 boot, bit=32A10004`。正式位流为 [pic_sdram.bit](1-hdmi/132/pic_sdram.bit)，SHA256：
+UART身份：`37_a1_02 boot, bit=37A10002`。正式位流为 [137_a1_02_seed315_A7A22706.bit](1-hdmi/137/000/137_a1_02_seed315_A7A22706.bit)，SHA256：
 
 ```text
-F6D045B02566757A64E3A24744DB31A1977D4554E36E3BD781DC02684CFB4BBE
+A7A22706FCCE79FE4B4DB52391814B88EE1F1AEEEAA8BBB000E8760B1E1A2209
 ```
+
+## 完赛基线资源与身份（132）
+
+132 完赛指标（9532/9800 Slice、18792 LUT、9821 REG、BRAM9K/32K 64/64 与 16/16、DSP/PLL 26/29 与 2/4、Setup/Hold +45/+36ps）与正式位流 `pic_sdram.bit`（SHA256 `F6D045B0…4BBE`，UART `32_a1_04 boot, bit=32A10004`）见[归档工程](../99-历史归档/完整工程/20261112_132至136版本登记/工程/132/README.md)。
 
 ## 仓库范围
 
 本仓库单独收录a_code中的正式工程与说明。整机图片、技术报告成品、TF运行媒体、原始历史归档和工具安装包不包含在本代码仓库内；部分历史说明中的上级工作区链接仅供本地追溯。TF卡资源需另行准备，测试向量与综合初始化数据已包含。
 
-根目录 `_script_logs/` 与 `2-demo/` 是本地维护和官方参考资料，不参与提交；132内部同名 `_script_logs/` 是实际脚本依赖，完整保留。
+根目录 `_script_logs/` 与 `2-demo/` 是本地维护和官方参考资料，不参与提交；137内部同名 `_script_logs/` 是实际脚本依赖，完整保留。
 
 第三方安路IP及加密核保留原有文件。本项目未指定覆盖所有内容的统一开源许可证。

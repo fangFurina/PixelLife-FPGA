@@ -1,0 +1,10 @@
+{
+  "Project": "137",
+  "SliceCapacity": 9800,
+  "SliceLimit": 9800,
+  "PreviousSliceLimit": 9600,
+  "DecisionDate": "2026-11-11",
+  "Reason": "User authorized device-capacity resource ceilings.",
+  "BoardCandidateExceptions": {},
+  "SoftSliceTarget": 9800
+}
