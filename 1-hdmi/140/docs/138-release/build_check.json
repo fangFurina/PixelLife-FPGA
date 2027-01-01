@@ -1,0 +1,13 @@
+{
+  "Build": "138_a1_01_seed319",
+  "Slices": 9766,
+  "SliceLimit": 9800,
+  "PreviousSliceLimit": 9600,
+  "ClockDomains": 6,
+  "Timing": "zero violations",
+  "LiveSourceMatchesSnapshot": true,
+  "RegisteredVerilog": 65,
+  "SnapshotFiles": 103,
+  "SHA256": "46496F5069A3CF95D2366C568219A4EE5264B0AC7D16105994FB1EE2024BE5F5",
+  "Scope": "Build resource/timing/snapshot only; not simulation, board or publication approval"
+}

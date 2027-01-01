@@ -1,0 +1,1824 @@
+Created by          : Tang Dynasty v6.2.168116
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Wed Nov 18 09:11:13 2026
+
+Top Model           : top
+Device              : EG4S20BG256
+Speed               : NA
+STA coverage        : 99.99%
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     Set Max Delay (Shadowed)
+Constr         :     set_max_delay -datapath_only -from [get_clocks {clk}]          -to [get_clocks {video_clk}]   25.000
+
+Statistics:
+	Setup Check    :              0   end points,               0   paths
+----------------------------------------------------------------------------------------------------
+
+Max Delay Paths
+----------------------------------------------------------------------------------------------------
+Begin Point         : u_osd/label_rom/read_b[3]_syn_4.clk(triggered by clock clk)
+End Point           : u_shared_ui_font/a0_n1_syn_358.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y058z3                                        pin: u_osd/label_rom/read_b[3]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[18],  src/top.v(1634)
+                                                                      pin: u_shared_ui_font/a0_n1_syn_358.mi[0]
+reg                 x023y060z0                                        net: color_state_pix[18],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_160.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[11],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_160.mi[0]
+reg                 x021y058z3                                        net: color_state_pix[11],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_131.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[9],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_131.mi[0]
+reg                 x020y062z3                                        net: color_state_pix[9],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_461.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[16],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_461.mi[0]
+reg                 x022y061z1                                        net: u_color_panel/mode[1],  src/osd/remote_help.v(908)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[0],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[0]
+reg                 x019y062z2                                        net: color_state_pix[0],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_41.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_425.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y060z0                                        pin: u_color_control/draft_rgb_reg[13]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[3],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_425.mi[0]
+reg                 x019y062z3                                        net: color_state_pix[3],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[1],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[1]
+reg                 x019y062z2                                        net: color_state_pix[1],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_135.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[5],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_135.mi[0]
+reg                 x019y063z2                                        net: color_state_pix[5],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[4],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[0]
+reg                 x020y062z2                                        net: color_state_pix[4],  src/top.v(1634)
+
+
+Begin Point         : u_ir_keys/interval_cmd_reg[1]_syn_69.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y061z2                                        pin: u_ir_keys/interval_cmd_reg[1]_syn_69.q[0]
+net (fo=2)                                                            net: color_hold[2],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[1]
+reg                 x020y062z2                                        net: color_state_pix[2],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_137.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[7],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_137.mi[0]
+reg                 x019y064z2                                        net: color_state_pix[7],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[6],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[0]
+reg                 x020y063z2                                        net: color_state_pix[6],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[8],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[1]
+reg                 x020y063z2                                        net: color_state_pix[8],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_43.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z1                                        pin: u_color_control/draft_rgb_reg[13]_syn_43.q[0]
+net (fo=2)                                                            net: color_hold[14],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[0]
+reg                 x018y060z1                                        net: color_state_pix[14],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[12],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[1]
+reg                 x018y060z1                                        net: color_state_pix[12],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_keyroute/bright_lvl_reg[3]_syn_47.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[15],  src/top.v(1634)
+                                                                      pin: u_keyroute/bright_lvl_reg[3]_syn_47.mi[0]
+reg                 x015y062z2                                        net: u_color_panel/mode[0],  src/osd/remote_help.v(908)
+
+
+Begin Point         : u_shared_ui_font/a1_n1_syn_178.clk(triggered by clock clk)
+End Point           : u_focus_overlay/rgb_out_b[6]_syn_75.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x026y058z2                                        pin: u_shared_ui_font/a1_n1_syn_178.q[0]
+net (fo=2)                                                            net: color_hold[19],  src/top.v(1634)
+                                                                      pin: u_focus_overlay/rgb_out_b[6]_syn_75.mi[0]
+reg                 x022y057z3                                        net: color_state_pix[19],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_158.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[10],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_158.mi[0]
+reg                 x020y059z3                                        net: color_state_pix[10],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_457.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[13],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_457.mi[0]
+reg                 x018y061z2                                        net: color_state_pix[13],  src/top.v(1634)
+
+
+Begin Point         : u_osd/label_rom/read_a[5]_syn_41.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_129.mi[0](triggered by clock video_clk)
+Check Type          : setup
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y059z1                                        pin: u_osd/label_rom/read_a[5]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[17],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_129.mi[0]
+reg                 x022y062z1                                        net: color_state_pix[17],  src/top.v(1634)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -datapath_only -from [get_regs -hier {color_hold[*]}] -to [get_regs -hier {color_state_pix[*]}] 25.000
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS     22.443ns, STNS      0.000ns,         0 Viol Endpoints,        20 Total Endpoints,        20 Paths Analyzed
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints,         0 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 22.443ns
+Begin Point         : color_hold_reg[12]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[12]_syn_4.mi[1] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 2.441ns (cell 0.289ns (11%), net 2.152ns (89%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[12]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3          0.146    r     0.146          pin: color_hold_reg[12]_syn_4.q[1]
+net (fo=2)                              2.152          2.298          net: color_hold[12],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[1]
+reg                 x018y060z1          0.143    r     2.441          net: color_state_pix[12],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                2.441               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[12]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 22.443               
+
+Slack               : 22.842ns
+Begin Point         : color_hold_reg[13]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : test_card_rgb[22]_syn_461.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 2.042ns (cell 0.289ns (14%), net 1.753ns (86%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[13]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3          0.146    r     0.146          pin: color_hold_reg[13]_syn_4.q[0]
+net (fo=2)                              1.753          1.899          net: color_hold[16],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_461.mi[0]
+reg                 x022y061z1          0.143    r     2.042          net: u_color_panel/mode[1],  src/osd/remote_help.v(908)
+--------------------------------------------------------------------  ---------------
+Arrival                                                2.042               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: test_card_rgb[22]_syn_461.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 22.842               
+
+Slack               : 23.028ns
+Begin Point         : color_hold_reg[15]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_keyroute/bright_lvl_reg[3]_syn_47.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.856ns (cell 0.289ns (15%), net 1.567ns (85%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[15]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1          0.146    r     0.146          pin: color_hold_reg[15]_syn_4.q[1]
+net (fo=2)                              1.567          1.713          net: color_hold[15],  src/top.v(1634)
+                                                                      pin: u_keyroute/bright_lvl_reg[3]_syn_47.mi[0]
+reg                 x015y062z2          0.143    r     1.856          net: u_color_panel/mode[0],  src/osd/remote_help.v(908)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.856               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_keyroute/bright_lvl_reg[3]_syn_47.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.028               
+
+Slack               : 23.079ns
+Begin Point         : color_hold_reg[15]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[0]_syn_158.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.805ns (cell 0.289ns (16%), net 1.516ns (84%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[15]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1          0.146    r     0.146          pin: color_hold_reg[15]_syn_4.q[0]
+net (fo=2)                              1.516          1.662          net: color_hold[10],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_158.mi[0]
+reg                 x020y059z3          0.143    r     1.805          net: color_state_pix[10],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.805               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_158.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.079               
+
+Slack               : 23.134ns
+Begin Point         : color_hold_reg[13]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : test_card_rgb[22]_syn_457.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.750ns (cell 0.289ns (16%), net 1.461ns (84%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[13]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3          0.146    r     0.146          pin: color_hold_reg[13]_syn_4.q[1]
+net (fo=2)                              1.461          1.607          net: color_hold[13],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_457.mi[0]
+reg                 x018y061z2          0.143    r     1.750          net: color_state_pix[13],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.750               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: test_card_rgb[22]_syn_457.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.134               
+
+Slack               : 23.160ns
+Begin Point         : color_hold_reg[4]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[8]_syn_4.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.724ns (cell 0.289ns (16%), net 1.435ns (84%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[4]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1          0.146    r     0.146          pin: color_hold_reg[4]_syn_4.q[0]
+net (fo=2)                              1.435          1.581          net: color_hold[6],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[0]
+reg                 x020y063z2          0.143    r     1.724          net: color_state_pix[6],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.724               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[8]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.160               
+
+Slack               : 23.181ns
+Begin Point         : u_ir_keys/interval_cmd_reg[1]_syn_69.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[2]_syn_4.mi[1] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.703ns (cell 0.289ns (16%), net 1.414ns (84%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_ir_keys/interval_cmd_reg[1]_syn_69.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x034y061z2          0.146    r     0.146          pin: u_ir_keys/interval_cmd_reg[1]_syn_69.q[0]
+net (fo=2)                              1.414          1.560          net: color_hold[2],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[1]
+reg                 x020y062z2          0.143    r     1.703          net: color_state_pix[2],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.703               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[2]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.181               
+
+Slack               : 23.196ns
+Begin Point         : color_hold_reg[8]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[8]_syn_4.mi[1] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.688ns (cell 0.289ns (17%), net 1.399ns (83%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[8]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1          0.146    r     0.146          pin: color_hold_reg[8]_syn_4.q[1]
+net (fo=2)                              1.399          1.545          net: color_hold[8],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[1]
+reg                 x020y063z2          0.143    r     1.688          net: color_state_pix[8],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.688               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[8]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.196               
+
+Slack               : 23.245ns
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_41.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : test_card_rgb[22]_syn_425.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.639ns (cell 0.289ns (17%), net 1.350ns (83%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_color_control/draft_rgb_reg[13]_syn_41.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x035y060z0          0.146    r     0.146          pin: u_color_control/draft_rgb_reg[13]_syn_41.q[0]
+net (fo=2)                              1.350          1.496          net: color_hold[3],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_425.mi[0]
+reg                 x019y062z3          0.143    r     1.639          net: color_state_pix[3],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.639               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: test_card_rgb[22]_syn_425.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.245               
+
+Slack               : 23.269ns
+Begin Point         : u_osd/label_rom/read_b[3]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_shared_ui_font/a0_n1_syn_358.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.615ns (cell 0.289ns (17%), net 1.326ns (83%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_osd/label_rom/read_b[3]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x028y058z3          0.146    r     0.146          pin: u_osd/label_rom/read_b[3]_syn_4.q[0]
+net (fo=2)                              1.326          1.472          net: color_hold[18],  src/top.v(1634)
+                                                                      pin: u_shared_ui_font/a0_n1_syn_358.mi[0]
+reg                 x023y060z0          0.143    r     1.615          net: color_state_pix[18],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.615               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_shared_ui_font/a0_n1_syn_358.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.269               
+
+Slack               : 23.290ns
+Begin Point         : color_hold_reg[12]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[0]_syn_160.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.594ns (cell 0.289ns (18%), net 1.305ns (82%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[12]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3          0.146    r     0.146          pin: color_hold_reg[12]_syn_4.q[0]
+net (fo=2)                              1.305          1.451          net: color_hold[11],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_160.mi[0]
+reg                 x021y058z3          0.143    r     1.594          net: color_state_pix[11],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.594               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_160.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.290               
+
+Slack               : 23.300ns
+Begin Point         : color_hold_reg[8]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[2]_syn_135.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.584ns (cell 0.289ns (18%), net 1.295ns (82%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[8]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1          0.146    r     0.146          pin: color_hold_reg[8]_syn_4.q[0]
+net (fo=2)                              1.295          1.441          net: color_hold[5],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_135.mi[0]
+reg                 x019y063z2          0.143    r     1.584          net: color_state_pix[5],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.584               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_135.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.300               
+
+Slack               : 23.395ns
+Begin Point         : u_osd/label_rom/read_a[5]_syn_41.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[2]_syn_129.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.489ns (cell 0.289ns (19%), net 1.200ns (81%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_osd/label_rom/read_a[5]_syn_41.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x028y059z1          0.146    r     0.146          pin: u_osd/label_rom/read_a[5]_syn_41.q[0]
+net (fo=2)                              1.200          1.346          net: color_hold[17],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_129.mi[0]
+reg                 x022y062z1          0.143    r     1.489          net: color_state_pix[17],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.489               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_129.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.395               
+
+Slack               : 23.444ns
+Begin Point         : color_hold_reg[1]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[1]_syn_4.mi[1] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.440ns (cell 0.289ns (20%), net 1.151ns (80%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[1]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3          0.146    r     0.146          pin: color_hold_reg[1]_syn_4.q[1]
+net (fo=2)                              1.151          1.297          net: color_hold[1],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[1]
+reg                 x019y062z2          0.143    r     1.440          net: color_state_pix[1],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.440               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[1]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.444               
+
+Slack               : 23.451ns
+Begin Point         : color_hold_reg[1]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[1]_syn_4.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.433ns (cell 0.289ns (20%), net 1.144ns (80%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[1]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3          0.146    r     0.146          pin: color_hold_reg[1]_syn_4.q[0]
+net (fo=2)                              1.144          1.290          net: color_hold[0],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[0]
+reg                 x019y062z2          0.143    r     1.433          net: color_state_pix[0],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.433               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[1]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.451               
+
+Slack               : 23.460ns
+Begin Point         : color_hold_reg[4]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[2]_syn_4.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.424ns (cell 0.289ns (20%), net 1.135ns (80%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[4]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1          0.146    r     0.146          pin: color_hold_reg[4]_syn_4.q[1]
+net (fo=2)                              1.135          1.281          net: color_hold[4],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[0]
+reg                 x020y062z2          0.143    r     1.424          net: color_state_pix[4],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.424               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[2]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.460               
+
+Slack               : 23.514ns
+Begin Point         : color_hold_reg[7]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[2]_syn_131.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.370ns (cell 0.289ns (21%), net 1.081ns (79%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[7]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0          0.146    r     0.146          pin: color_hold_reg[7]_syn_4.q[0]
+net (fo=2)                              1.081          1.227          net: color_hold[9],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_131.mi[0]
+reg                 x020y062z3          0.143    r     1.370          net: color_state_pix[9],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.370               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_131.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.514               
+
+Slack               : 23.561ns
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_43.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : color_state_pix_reg[12]_syn_4.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.323ns (cell 0.289ns (21%), net 1.034ns (79%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_color_control/draft_rgb_reg[13]_syn_43.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z1          0.146    r     0.146          pin: u_color_control/draft_rgb_reg[13]_syn_43.q[0]
+net (fo=2)                              1.034          1.180          net: color_hold[14],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[0]
+reg                 x018y060z1          0.143    r     1.323          net: color_state_pix[14],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.323               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: color_state_pix_reg[12]_syn_4.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.561               
+
+Slack               : 23.619ns
+Begin Point         : color_hold_reg[7]_syn_4.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_interval_overlay/ink1_b[2]_syn_137.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 1.265ns (cell 0.289ns (22%), net 0.976ns (78%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: color_hold_reg[7]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0          0.146    r     0.146          pin: color_hold_reg[7]_syn_4.q[1]
+net (fo=2)                              0.976          1.122          net: color_hold[7],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_137.mi[0]
+reg                 x019y064z2          0.143    r     1.265          net: color_state_pix[7],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.265               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_137.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.619               
+
+Slack               : 23.905ns
+Begin Point         : u_shared_ui_font/a1_n1_syn_178.clk (rising edge triggered by clock clk  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_focus_overlay/rgb_out_b[6]_syn_75.mi[0] (rising edge triggered by clock video_clk  { rise@0.000000ns  fall@12.500000ns  period=25.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 25.000ns { video_clk rising@0.000ns - clk rising@0.000ns }
+Data Path Delay     : 0.979ns (cell 0.289ns (29%), net 0.690ns (71%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)                            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: u_shared_ui_font/a1_n1_syn_178.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x026y058z2          0.146    r     0.146          pin: u_shared_ui_font/a1_n1_syn_178.q[0]
+net (fo=2)                              0.690          0.836          net: color_hold[19],  src/top.v(1634)
+                                                                      pin: u_focus_overlay/rgb_out_b[6]_syn_75.mi[0]
+reg                 x022y057z3          0.143    r     0.979          net: color_state_pix[19],  src/top.v(1634)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.979               
+
+source latency                          0.000          0.000               
+port                R7                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x020y071            0.000          0.000          pin: clk_syn_2.di
+net (fo=629)        x040y071            0.000          0.000          net: clk_dup_1,  src/top.v(3)
+                                                                      pin: video_pll_m0/pll_inst.refclk
+PLL                 x040y071            0.000          0.000          pin: video_pll_m0/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: video_pll_m0/clk0_buf,  al_ip/video_pll/video_pll.v(35)
+                                                                      pin: video_pll_m0/bufg_feedback.clki
+GCLK                x039y070z2          0.000          0.000          pin: video_pll_m0/bufg_feedback.clko
+net (fo=2428)                           0.000          0.000          net: video_clk,  src/top.v(97)
+                                                                      pin: u_focus_overlay/rgb_out_b[6]_syn_75.clk
+constraint delay                       25.000         25.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         24.884               
+clock uncertainty                       0.000         24.884               
+clock pessimism                         0.000         24.884               
+--------------------------------------------------------------------  ---------------
+Required                                              24.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                 23.905               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+
+
+
+
+Exclusive Clock Groups
+--------------------
+
+Set False Path
+--------------------
+
+From flow sdc
+--------------------
+----------------------------------------------------------------------------------------------------
+Path Group     :     Set False Path
+Constr         :     set_false_path -hold -from [get_clocks {clk}]          -to [get_clocks {video_clk}]   25.000
+
+Statistics:
+	Setup Check    :              0   end points,               0   paths
+----------------------------------------------------------------------------------------------------
+
+
+Min Delay Paths
+----------------------------------------------------------------------------------------------------
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_457.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[13],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_457.mi[0]
+reg                 x018y061z2                                        net: color_state_pix[13],  src/top.v(1634)
+
+
+Begin Point         : u_osd/label_rom/read_b[3]_syn_4.clk(triggered by clock clk)
+End Point           : u_shared_ui_font/a0_n1_syn_358.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y058z3                                        pin: u_osd/label_rom/read_b[3]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[18],  src/top.v(1634)
+                                                                      pin: u_shared_ui_font/a0_n1_syn_358.mi[0]
+reg                 x023y060z0                                        net: color_state_pix[18],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_461.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[16],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_461.mi[0]
+reg                 x022y061z1                                        net: u_color_panel/mode[1],  src/osd/remote_help.v(908)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_131.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[9],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_131.mi[0]
+reg                 x020y062z3                                        net: color_state_pix[9],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_135.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[5],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_135.mi[0]
+reg                 x019y063z2                                        net: color_state_pix[5],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_137.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[7],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_137.mi[0]
+reg                 x019y064z2                                        net: color_state_pix[7],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_158.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[10],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_158.mi[0]
+reg                 x020y059z3                                        net: color_state_pix[10],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_160.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[11],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_160.mi[0]
+reg                 x021y058z3                                        net: color_state_pix[11],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[0],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[0]
+reg                 x019y062z2                                        net: color_state_pix[0],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[1],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[1]
+reg                 x019y062z2                                        net: color_state_pix[1],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[4],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[0]
+reg                 x020y062z2                                        net: color_state_pix[4],  src/top.v(1634)
+
+
+Begin Point         : u_ir_keys/interval_cmd_reg[1]_syn_69.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y061z2                                        pin: u_ir_keys/interval_cmd_reg[1]_syn_69.q[0]
+net (fo=2)                                                            net: color_hold[2],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[1]
+reg                 x020y062z2                                        net: color_state_pix[2],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[6],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[0]
+reg                 x020y063z2                                        net: color_state_pix[6],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[8],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[1]
+reg                 x020y063z2                                        net: color_state_pix[8],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_43.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z1                                        pin: u_color_control/draft_rgb_reg[13]_syn_43.q[0]
+net (fo=2)                                                            net: color_hold[14],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[0]
+reg                 x018y060z1                                        net: color_state_pix[14],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[12],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[1]
+reg                 x018y060z1                                        net: color_state_pix[12],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_41.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_425.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y060z0                                        pin: u_color_control/draft_rgb_reg[13]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[3],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_425.mi[0]
+reg                 x019y062z3                                        net: color_state_pix[3],  src/top.v(1634)
+
+
+Begin Point         : u_shared_ui_font/a1_n1_syn_178.clk(triggered by clock clk)
+End Point           : u_focus_overlay/rgb_out_b[6]_syn_75.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x026y058z2                                        pin: u_shared_ui_font/a1_n1_syn_178.q[0]
+net (fo=2)                                                            net: color_hold[19],  src/top.v(1634)
+                                                                      pin: u_focus_overlay/rgb_out_b[6]_syn_75.mi[0]
+reg                 x022y057z3                                        net: color_state_pix[19],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_keyroute/bright_lvl_reg[3]_syn_47.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[15],  src/top.v(1634)
+                                                                      pin: u_keyroute/bright_lvl_reg[3]_syn_47.mi[0]
+reg                 x015y062z2                                        net: u_color_panel/mode[0],  src/osd/remote_help.v(908)
+
+
+Begin Point         : u_osd/label_rom/read_a[5]_syn_41.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_129.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y059z1                                        pin: u_osd/label_rom/read_a[5]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[17],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_129.mi[0]
+reg                 x022y062z1                                        net: color_state_pix[17],  src/top.v(1634)
+
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     Set False Path
+Constr         :     set_false_path -hold -from [get_regs -hier {color_hold[*]}] -to [get_regs -hier {color_state_pix[*]}] 25.000
+
+Statistics:
+	Setup Check    :              0   end points,               0   paths
+----------------------------------------------------------------------------------------------------
+
+
+Min Delay Paths
+----------------------------------------------------------------------------------------------------
+Begin Point         : u_osd/label_rom/read_b[3]_syn_4.clk(triggered by clock clk)
+End Point           : u_shared_ui_font/a0_n1_syn_358.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y058z3                                        pin: u_osd/label_rom/read_b[3]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[18],  src/top.v(1634)
+                                                                      pin: u_shared_ui_font/a0_n1_syn_358.mi[0]
+reg                 x023y060z0                                        net: color_state_pix[18],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_160.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[11],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_160.mi[0]
+reg                 x021y058z3                                        net: color_state_pix[11],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_131.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[9],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_131.mi[0]
+reg                 x020y062z3                                        net: color_state_pix[9],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_461.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[16],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_461.mi[0]
+reg                 x022y061z1                                        net: u_color_panel/mode[1],  src/osd/remote_help.v(908)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[0],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[0]
+reg                 x019y062z2                                        net: color_state_pix[0],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_41.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_425.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y060z0                                        pin: u_color_control/draft_rgb_reg[13]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[3],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_425.mi[0]
+reg                 x019y062z3                                        net: color_state_pix[3],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[1]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[1]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y060z3                                        pin: color_hold_reg[1]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[1],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[1]_syn_4.mi[1]
+reg                 x019y062z2                                        net: color_state_pix[1],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_135.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[5],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_135.mi[0]
+reg                 x019y063z2                                        net: color_state_pix[5],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[4],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[0]
+reg                 x020y062z2                                        net: color_state_pix[4],  src/top.v(1634)
+
+
+Begin Point         : u_ir_keys/interval_cmd_reg[1]_syn_69.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[2]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y061z2                                        pin: u_ir_keys/interval_cmd_reg[1]_syn_69.q[0]
+net (fo=2)                                                            net: color_hold[2],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[2]_syn_4.mi[1]
+reg                 x020y062z2                                        net: color_state_pix[2],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[7]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_137.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y062z0                                        pin: color_hold_reg[7]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[7],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_137.mi[0]
+reg                 x019y064z2                                        net: color_state_pix[7],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[4]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x035y061z1                                        pin: color_hold_reg[4]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[6],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[0]
+reg                 x020y063z2                                        net: color_state_pix[6],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[8]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[8]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y062z1                                        pin: color_hold_reg[8]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[8],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[8]_syn_4.mi[1]
+reg                 x020y063z2                                        net: color_state_pix[8],  src/top.v(1634)
+
+
+Begin Point         : u_color_control/draft_rgb_reg[13]_syn_43.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z1                                        pin: u_color_control/draft_rgb_reg[13]_syn_43.q[0]
+net (fo=2)                                                            net: color_hold[14],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[0]
+reg                 x018y060z1                                        net: color_state_pix[14],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[12]_syn_4.clk(triggered by clock clk)
+End Point           : color_state_pix_reg[12]_syn_4.mi[1](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x033y059z3                                        pin: color_hold_reg[12]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[12],  src/top.v(1634)
+                                                                      pin: color_state_pix_reg[12]_syn_4.mi[1]
+reg                 x018y060z1                                        net: color_state_pix[12],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_keyroute/bright_lvl_reg[3]_syn_47.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[15],  src/top.v(1634)
+                                                                      pin: u_keyroute/bright_lvl_reg[3]_syn_47.mi[0]
+reg                 x015y062z2                                        net: u_color_panel/mode[0],  src/osd/remote_help.v(908)
+
+
+Begin Point         : u_shared_ui_font/a1_n1_syn_178.clk(triggered by clock clk)
+End Point           : u_focus_overlay/rgb_out_b[6]_syn_75.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x026y058z2                                        pin: u_shared_ui_font/a1_n1_syn_178.q[0]
+net (fo=2)                                                            net: color_hold[19],  src/top.v(1634)
+                                                                      pin: u_focus_overlay/rgb_out_b[6]_syn_75.mi[0]
+reg                 x022y057z3                                        net: color_state_pix[19],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[15]_syn_4.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[0]_syn_158.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x031y060z1                                        pin: color_hold_reg[15]_syn_4.q[0]
+net (fo=2)                                                            net: color_hold[10],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[0]_syn_158.mi[0]
+reg                 x020y059z3                                        net: color_state_pix[10],  src/top.v(1634)
+
+
+Begin Point         : color_hold_reg[13]_syn_4.clk(triggered by clock clk)
+End Point           : test_card_rgb[22]_syn_457.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x034y059z3                                        pin: color_hold_reg[13]_syn_4.q[1]
+net (fo=2)                                                            net: color_hold[13],  src/top.v(1634)
+                                                                      pin: test_card_rgb[22]_syn_457.mi[0]
+reg                 x018y061z2                                        net: color_state_pix[13],  src/top.v(1634)
+
+
+Begin Point         : u_osd/label_rom/read_a[5]_syn_41.clk(triggered by clock clk)
+End Point           : u_interval_overlay/ink1_b[2]_syn_129.mi[0](triggered by clock video_clk)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x028y059z1                                        pin: u_osd/label_rom/read_a[5]_syn_41.q[0]
+net (fo=2)                                                            net: color_hold[17],  src/top.v(1634)
+                                                                      pin: u_interval_overlay/ink1_b[2]_syn_129.mi[0]
+reg                 x022y062z1                                        net: color_state_pix[17],  src/top.v(1634)
+
+

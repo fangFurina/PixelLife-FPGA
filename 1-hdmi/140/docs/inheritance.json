@@ -1,0 +1,353 @@
+{
+  "source": "D:\\Code\\anlu-FPGA\\a_code\\1-hdmi\\138",
+  "target": "D:\\Code\\anlu-FPGA\\a_code\\1-hdmi\\139",
+  "parentBit": "138_a1_01_seed319_46496F50.bit",
+  "parentSHA256": "46496F5069A3CF95D2366C568219A4EE5264B0AC7D16105994FB1EE2024BE5F5",
+  "buildInputIdentityDelta": [
+    "pic_sdram.al",
+    "src\\top.v"
+  ],
+  "identityFixture": "sim/control/tb_four_bank.v",
+  "verifiedVectors": {
+    "sim\\animation_catalog_88.hex": {
+      "gzip": "sim\\vectors\\animation_catalog_88.hex.gz",
+      "SHA256": "49193C26D193F737480C383833E4534C5490425DD9E909C87EA2F9D381F367F7"
+    },
+    "sim\\bmp_px_expect.hex": {
+      "gzip": "sim\\vectors\\bmp_px_expect.hex.gz",
+      "SHA256": "A6102A6F4D2211096B2848B6CFA8ECE002FB82DF8EF52E763E083DB21E6E23F7"
+    },
+    "sim\\decay_bands.hex": {
+      "gzip": "sim\\vectors\\decay_bands.hex.gz",
+      "SHA256": "40AA5BC1ADA355B7817FFB77C453D98E342ABB813685A9670B217D9C7B2ECDEB"
+    },
+    "sim\\decay_peaks.hex": {
+      "gzip": "sim\\vectors\\decay_peaks.hex.gz",
+      "SHA256": "22C64D7C4446715915818AA168B62CCF8BD4CDF00A5E47443F53DA608FF2A61E"
+    },
+    "sim\\decay_samples.hex": {
+      "gzip": "sim\\vectors\\decay_samples.hex.gz",
+      "SHA256": "741249FB9B514F1B5214E253F3AAC9F75F944451458A653B2C2E44EA91D4B734"
+    },
+    "sim\\dec_bpp_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_bpp_bytes.hex.gz",
+      "SHA256": "A78734AEE2BE9B4F6E40878F57D4CBAE78E5E278E636B1CE6ACA7882D9A1F63F"
+    },
+    "sim\\dec_bpp_px.hex": {
+      "gzip": "sim\\vectors\\dec_bpp_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_comp_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_comp_bytes.hex.gz",
+      "SHA256": "759241E38035BE13421B86B3AF475F19CD5B32EC8A698A2EBED18FB12EDCF0D8"
+    },
+    "sim\\dec_comp_px.hex": {
+      "gzip": "sim\\vectors\\dec_comp_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_dib_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_dib_bytes.hex.gz",
+      "SHA256": "EF20403461BEE484130CEE187352F5FC1AF2ADC15C7A521CCCCA04C7F4D61930"
+    },
+    "sim\\dec_dib_px.hex": {
+      "gzip": "sim\\vectors\\dec_dib_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_dim_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_dim_bytes.hex.gz",
+      "SHA256": "8AB27BF11164D2BB5E039D0C99323FFF211D6613D232BB81E428505C063BA10A"
+    },
+    "sim\\dec_dim_px.hex": {
+      "gzip": "sim\\vectors\\dec_dim_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_fuse_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_fuse_bytes.hex.gz",
+      "SHA256": "74F29745A23AB8DAE86D3690DBC1F77CB524B31A2F325C33159602EB90994A7F"
+    },
+    "sim\\dec_fuse_px.hex": {
+      "gzip": "sim\\vectors\\dec_fuse_px.hex.gz",
+      "SHA256": "1D2CA292D32F703CD856ED9ADF1B74C58F7B94378C5283792FD95E3B48D8778C"
+    },
+    "sim\\dec_off_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_off_bytes.hex.gz",
+      "SHA256": "36BB357EA43191C6266B2EA9E64F6C7EB23B16E99D4CADE298DFD64E1F0D2C75"
+    },
+    "sim\\dec_off_px.hex": {
+      "gzip": "sim\\vectors\\dec_off_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_ok_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_ok_bytes.hex.gz",
+      "SHA256": "EB7A87F186132D947CE6246A233584E8C5C4BD6D93EB48C5AAB051CFF1A97455"
+    },
+    "sim\\dec_ok_px.hex": {
+      "gzip": "sim\\vectors\\dec_ok_px.hex.gz",
+      "SHA256": "79E5882139AC00EB364E1B94F1DAE032DBAD5D6684CA65B118113DE2C99DCF3A"
+    },
+    "sim\\dec_planes_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_planes_bytes.hex.gz",
+      "SHA256": "9B61A93471CBCF95B87DD676AB66783502CCFE6FC850FB528701F1235E209A58"
+    },
+    "sim\\dec_planes_px.hex": {
+      "gzip": "sim\\vectors\\dec_planes_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\dec_real_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_real_bytes.hex.gz",
+      "SHA256": "F62D34F42C47DD53C8BDA19A0AE0F93626F62F2483A4929946DCC7AEEECA4E9F"
+    },
+    "sim\\dec_real_px.hex": {
+      "gzip": "sim\\vectors\\dec_real_px.hex.gz",
+      "SHA256": "BF3A866ED1D39D16AFD1FE46BD78465E5CC0400B8AB2474F6FE97252E53962E8"
+    },
+    "sim\\dec_reok_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_reok_bytes.hex.gz",
+      "SHA256": "EB7A87F186132D947CE6246A233584E8C5C4BD6D93EB48C5AAB051CFF1A97455"
+    },
+    "sim\\dec_reok_px.hex": {
+      "gzip": "sim\\vectors\\dec_reok_px.hex.gz",
+      "SHA256": "79E5882139AC00EB364E1B94F1DAE032DBAD5D6684CA65B118113DE2C99DCF3A"
+    },
+    "sim\\dec_sig_bytes.hex": {
+      "gzip": "sim\\vectors\\dec_sig_bytes.hex.gz",
+      "SHA256": "164F4E845C62D4506A0E226428D8B8F0089424DAC7CF515F4AC17275ED94BF59"
+    },
+    "sim\\dec_sig_px.hex": {
+      "gzip": "sim\\vectors\\dec_sig_px.hex.gz",
+      "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    "sim\\fat32_img.hex": {
+      "gzip": "sim\\vectors\\fat32_img.hex.gz",
+      "SHA256": "4004BB4F99A32404C7F1B65805FC2775AC74272483270B09AB6F9D1E4CD31D2E"
+    },
+    "sim\\fat32_img_dirloop.hex": {
+      "gzip": "sim\\vectors\\fat32_img_dirloop.hex.gz",
+      "SHA256": "DAAE8BBE5463C7522F16826034826EEB8F8C3B30B9E4AE24E9AEB8C36F63AFBA"
+    },
+    "sim\\fat32_img_mix.hex": {
+      "gzip": "sim\\vectors\\fat32_img_mix.hex.gz",
+      "SHA256": "4FD7CFF5A86A7E7A49A84A7E905A150224418E8EA833CF710EB8EF4BF8901FCD"
+    },
+    "sim\\fat32_img_real.hex": {
+      "gzip": "sim\\vectors\\fat32_img_real.hex.gz",
+      "SHA256": "978DD8949726C6B9D6A2C18BF34ACF545266D23C68DBE39A2EE4BC2A627FF6B7"
+    },
+    "sim\\fat32_img_wav.hex": {
+      "gzip": "sim\\vectors\\fat32_img_wav.hex.gz",
+      "SHA256": "54F9217C3A1F926987BAD0C4449D764C14675F2370EA6D8034102E4C899C8432"
+    },
+    "sim\\foliage_rtl.hex": {
+      "gzip": "sim\\vectors\\foliage_rtl.hex.gz",
+      "SHA256": "8ACC3CEA92695FF7E56D9F05B330F2DBC27789442B51A066CF8676283EE83252"
+    },
+    "sim\\menu_input_82era.hex": {
+      "gzip": "sim\\vectors\\menu_input_82era.hex.gz",
+      "SHA256": "09D7EA431458AD7ED36D837C0904207A84FBD3E15FF95AFD78FC6A96705E266A"
+    },
+    "sim\\night_card_88.hex": {
+      "gzip": "sim\\vectors\\night_card_88.hex.gz",
+      "SHA256": "D2E6465B2C6583424178C32B3E968DE6E14C87783411C35907B9D2CFE66ABD3B"
+    },
+    "sim\\night_packet_88.hex": {
+      "gzip": "sim\\vectors\\night_packet_88.hex.gz",
+      "SHA256": "274024F0F9626A60DDF1CCC781AA1959B24016EFD5099221940F6C959502A258"
+    },
+    "sim\\night_packet_t0_88.hex": {
+      "gzip": "sim\\vectors\\night_packet_t0_88.hex.gz",
+      "SHA256": "D841B1B5098F53C12C74031F7865B5DBFB4EF6E584246FB9B509B0F817AD5CA9"
+    },
+    "sim\\night_packet_t1_88.hex": {
+      "gzip": "sim\\vectors\\night_packet_t1_88.hex.gz",
+      "SHA256": "4096FF255E894795988AC9352D97F544E69774F364E2B99A14CF24A83108688A"
+    },
+    "sim\\night_packet_t1_94_a2.hex": {
+      "gzip": "sim\\vectors\\night_packet_t1_94_a2.hex.gz",
+      "SHA256": "B836717B4E0B68E7101342213F9DA32018876C4DF5982FDE7621A1E2202F0E39"
+    },
+    "sim\\night_sdram_85.hex": {
+      "gzip": "sim\\vectors\\night_sdram_85.hex.gz",
+      "SHA256": "0F8D56158FDC9C5E03996E7FE01315FDF8EF4CEAC8CA99A7FE7F39DB13B3D175"
+    },
+    "sim\\night_sdram_88.hex": {
+      "gzip": "sim\\vectors\\night_sdram_88.hex.gz",
+      "SHA256": "0F8D56158FDC9C5E03996E7FE01315FDF8EF4CEAC8CA99A7FE7F39DB13B3D175"
+    },
+    "sim\\night_sdram_t0_88.hex": {
+      "gzip": "sim\\vectors\\night_sdram_t0_88.hex.gz",
+      "SHA256": "D4FF5A49201E4AEBED0F42E84CA721A2DB30821C40762F0608465498BEF766E9"
+    },
+    "sim\\night_sdram_t1_88.hex": {
+      "gzip": "sim\\vectors\\night_sdram_t1_88.hex.gz",
+      "SHA256": "4D0A6C8898978CEF57694BE776B6EA9AE8430C797286570CD42121FEA620C9C5"
+    },
+    "sim\\night_sdram_t1_94.hex": {
+      "gzip": "sim\\vectors\\night_sdram_t1_94.hex.gz",
+      "SHA256": "37C95FAE093716B6C911ADEF98AFC36307FD254EDC736402A498FA0758FD5551"
+    },
+    "sim\\night_sdram_t1_94_a2.hex": {
+      "gzip": "sim\\vectors\\night_sdram_t1_94_a2.hex.gz",
+      "SHA256": "CE93F495B17D04F0714EE1345151DD25F0E87E9C41E33C006F9B06065B934362"
+    },
+    "sim\\nn_a1_dump.hex": {
+      "gzip": "sim\\vectors\\nn_a1_dump.hex.gz",
+      "SHA256": "8C2A12614ADAB267C546054F0E934121B3EA5A4ECEDC363B1F20F0A252D88A7A"
+    },
+    "sim\\nn_a1_expect.hex": {
+      "gzip": "sim\\vectors\\nn_a1_expect.hex.gz",
+      "SHA256": "8C2A12614ADAB267C546054F0E934121B3EA5A4ECEDC363B1F20F0A252D88A7A"
+    },
+    "sim\\rain_reference_v8_bytes.hex": {
+      "gzip": "sim\\vectors\\rain_reference_v8_bytes.hex.gz",
+      "SHA256": "4B2F859A523B95194FEC1DB6925B1079211D8DB031CDA7782C8988070219CB32"
+    },
+    "sim\\sine1k_bands.hex": {
+      "gzip": "sim\\vectors\\sine1k_bands.hex.gz",
+      "SHA256": "0D4819B144E199B1991C954CCC17378C8308C637188141329962AE97256C5BD9"
+    },
+    "sim\\sine1k_peaks.hex": {
+      "gzip": "sim\\vectors\\sine1k_peaks.hex.gz",
+      "SHA256": "612A6DC20B2161F6815CD8C334AB473921B80F9358FB50CD5A17CB1E1FBD46FF"
+    },
+    "sim\\sine1k_samples.hex": {
+      "gzip": "sim\\vectors\\sine1k_samples.hex.gz",
+      "SHA256": "FD62E2AADC9B615BA174F7369C8876C03308F071615663C04C97C56C608BEEDB"
+    },
+    "sim\\theme_card_88.hex": {
+      "gzip": "sim\\vectors\\theme_card_88.hex.gz",
+      "SHA256": "F216BE5F7CE775D69007E9110722E0B60E82A2BF7BACC7E1E86A84A33654E0A7"
+    }
+  },
+  "excludedFromActiveCopy": {
+    ".": [
+      1,
+      598
+    ],
+    "000": [
+      3,
+      1420386
+    ],
+    "docs": [
+      14,
+      1068217
+    ],
+    "run_td": [
+      749,
+      141104751
+    ],
+    "sim": [
+      1500,
+      370425345
+    ]
+  },
+  "sourceStats": {
+    ".": [
+      2,
+      28056
+    ],
+    "000": [
+      3,
+      1420386
+    ],
+    "al_ip": [
+      20,
+      188865
+    ],
+    "constraints": [
+      3,
+      22731
+    ],
+    "docs": [
+      14,
+      1068217
+    ],
+    "run_td": [
+      749,
+      141104751
+    ],
+    "scripts": [
+      3,
+      2641
+    ],
+    "sim": [
+      1774,
+      388625621
+    ],
+    "src": [
+      79,
+      1811735
+    ],
+    "_script_logs": [
+      17,
+      97982
+    ]
+  },
+  "targetStatsBeforeThisManifest": {
+    ".": [
+      2,
+      27987
+    ],
+    "000": [
+      2,
+      710138
+    ],
+    "al_ip": [
+      20,
+      188865
+    ],
+    "constraints": [
+      3,
+      22731
+    ],
+    "docs": [
+      14,
+      1291263
+    ],
+    "run_td": [
+      1,
+      188
+    ],
+    "scripts": [
+      3,
+      2641
+    ],
+    "sim": [
+      274,
+      18200361
+    ],
+    "src": [
+      79,
+      1811735
+    ],
+    "UI布局定稿": [
+      3,
+      731804
+    ],
+    "_script_logs": [
+      17,
+      97982
+    ]
+  },
+  "parentEvidence": {
+    "138优化记录.md": "80BB161FBEB2AAB7134765D30A6BFE756514A7CEB0484287AAE983765CF3CD52",
+    "baseline138_development.log": "EA4E33E4148D28841DA5092D4BB370200108BA825C2D0FCEEC7BB8DE185B1E04",
+    "baseline138_scale_recheck.log": "7E91E44A157B274D0FB456F82B5DAA3834C7979B0F736A840380BDAB5FDF11B3",
+    "build_check.json": "F0616EC589D4E1E11CEEDD7AB93067C207C05D3CBE636A08934822CE4E191574",
+    "color_payload_timing.rpt": "80A7A89642E6F0613493EEA928DB8AF57F468F085F693B9B3240CEE932B31FA0",
+    "phy.area": "32E4F05111AD59D15AE63D8C48A22A1EED1674A6534E31A1E7E6220826FA47D4",
+    "route.qor": "4E0E9A672A0441AE49443C7851078CF80824AE8BADC6A707D6ADD8C6DEAB5F7D",
+    "scale_equivalence319.log": "3CF2FCA1B0BB2B4C0567E4DCC28A2D252DE0E15BE007396FBEB268D83692EE37",
+    "simulate138.console.log": "684729C480A86A5AE3359F435FE9DA635A6ED75FB717D3C140EA364A1B9740D6",
+    "source_manifest.json": "F042157B8C02438A31B1BAD06CFF345514B7D7ACD6DAD1B07A3312AF9678BF15",
+    "timing.rpt": "26F9B522077CAFA26F01C1A34BC47C89C14CDBC1276818C55B1FA51E6F3155FD",
+    "timing_full.rpt": "05FE96532F4AA9AD3CD06A5F1185D3F5A6FB6EFDA0DBD87F3950AB92908B5D45"
+  },
+  "approvedPreview": {
+    "path": "UI布局定稿/雨巷主界面_新旧对照.png",
+    "SHA256": "69E3F499357A8FFB0AD8548267F457B2FC0607A27B8CA863CC4EF0F9219A4A4D",
+    "nativeImage": {
+      "path": "UI布局定稿/雨巷主界面_定稿.png",
+      "SHA256": "8CD03A62C0AA3D152850468DED6C2A8248D24BB9255F2BBBC559D22D80286A62"
+    }
+  }
+}

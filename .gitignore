@@ -2,14 +2,11 @@
 /_script_logs/
 /2-demo/
 # Regenerable build and simulator outputs
-/1-hdmi/137/run_td/
-/1-hdmi/137/sim/work*/
-/1-hdmi/137/sim/*.hex
-!/1-hdmi/137/sim/animation_headers.hex
-!/1-hdmi/137/sim/animation_headers_meta.hex
-/1-hdmi/137/sim/*.log
-/1-hdmi/137/sim/*.ppm
-/1-hdmi/137/sim/transcript
+/1-hdmi/*/run_td/
+/1-hdmi/*/sim/work*/
+/1-hdmi/*/sim/*.log
+/1-hdmi/*/sim/*.ppm
+/1-hdmi/*/sim/transcript
 *.wlf
 *.vcd
 *.ucdb
